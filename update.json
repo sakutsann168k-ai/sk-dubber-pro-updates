@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.0.5",
+  "latest_version": "1.0.6",
   "update_type": "patch",
-  "update_url": "https://github.com/sakutsann168k-ai/sk-dubber-pro-updates/releases/download/v1.0.5/SK_Dubber_Pro_Patch_v1.0.5.zip",
+  "update_url": "https://github.com/sakutsann168k-ai/sk-dubber-pro-updates/releases/download/v1.0.6/SK_Dubber_Pro_Patch_v1.0.6.zip",
   "update_urls": [],
-  "update_sha256": "f6866da40651b69c5c646249d18a9f7a51aba2be057139e706206a135808cea9",
-  "release_notes": "v1.0.5: Fluid Responsive UI & Typography (zero clipping), Cleaner Sidebar, iPhone Telegram Mini App HTTP/2 fix, Playable Completed Movie Folders (MP3/MP4 streaming + Send to Chat), and separated update.json 1-click Auto-Updater."
+  "update_sha256": "f368da83b7f1f72d71d28f59875cc15d43a1f25259f4ab04582cb70d8731481b",
+  "release_notes": "v1.0.6: Fixed FunASR numba.jit crash on target PCs (SenseVoiceSmall & Paraformer-Large), added Buy Admin a Coffee! KHQR button & dialog, updated Telegram Admin link to t.me/s_sann11, and synced Mini App version badge."
 }
