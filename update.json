@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.0.6",
+  "latest_version": "1.0.7",
   "update_type": "patch",
-  "update_url": "https://github.com/sakutsann168k-ai/sk-dubber-pro-updates/releases/download/v1.0.6/SK_Dubber_Pro_Patch_v1.0.6.zip",
+  "update_url": "https://github.com/sakutsann168k-ai/sk-dubber-pro-updates/releases/download/v1.0.7/SK_Dubber_Pro_Patch_v1.0.7.zip",
   "update_urls": [],
-  "update_sha256": "f368da83b7f1f72d71d28f59875cc15d43a1f25259f4ab04582cb70d8731481b",
-  "release_notes": "v1.0.6: Fixed FunASR numba.jit crash on target PCs (SenseVoiceSmall & Paraformer-Large), added Buy Admin a Coffee! KHQR button & dialog, updated Telegram Admin link to t.me/s_sann11, and synced Mini App version badge."
+  "update_sha256": "47ba87560ec5276171c8f7578b7c4c1d87b4674cec54964522ff8372d02a24cb",
+  "release_notes": "v1.0.7: បន្ថែមមុខងារគ្រប់គ្រង VPN លើ Telegram Bot & Mini App (/vpn, /vpnopen, /vpnswitch, /vpnprovider, /vpnservers) និងកំណត់ Result Folder ពីចម្ងាយ (/folder, /setfolder); បន្ថែមមុខងារ Auto-Open/Connect VPN ពេល Generate Voice (MS Edge-TTS); បន្ថែមការប្ដូរស្វ័យប្រវត្តិពី Translate API ទៅ Gemini Web ជាមួយ /webfallback & ប៊ូតុង Mini App ព្រមទាំងប្រព័ន្ធការពារ stale-worker (run_id guard); Auto-Pilot ឥឡូវចងចាំ Setting & Folder Path ភ្លាមៗ; និងបញ្ចូលការជួសជុល RTX 3050 / FunASR ពេញលេញ (funasr_tables_fix, ctranslate2/transformers, ជួសជុល Paraformer save/load, sticky global _GPU_FAILED, និងការការពារ FP32 សម្រាប់ VRAM ទាប)។"
 }
