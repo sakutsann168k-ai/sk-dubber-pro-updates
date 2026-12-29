@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.0.7",
+  "latest_version": "1.0.8",
   "update_type": "patch",
-  "update_url": "https://github.com/sakutsann168k-ai/sk-dubber-pro-updates/releases/download/v1.0.7/SK_Dubber_Pro_Patch_v1.0.7.zip",
+  "update_url": "https://github.com/sakutsann168k-ai/sk-dubber-pro-updates/releases/download/v1.0.8/SK_Dubber_Pro_Patch_v1.0.8.zip",
   "update_urls": [],
-  "update_sha256": "47ba87560ec5276171c8f7578b7c4c1d87b4674cec54964522ff8372d02a24cb",
-  "release_notes": "SK Dubber Pro v1.0.7\n\n[មុខងារថ្មីៗ]\n• គ្រប់គ្រង VPN លើ Telegram Bot & Mini App (/vpn, /vpnopen, /vpnswitch, /vpnprovider, /vpnservers)\n• កំណត់ Result Folder ពីចម្ងាយ (/folder, /setfolder)\n• Auto-Open / Connect VPN ពេល Generate Voice (MS Edge-TTS)\n• ប្ដូរស្វ័យប្រវត្តិ Gemini API → Gemini Web ពេល Translate error/limit (/webfallback & Mini App)\n\n[ការកែលម្អ]\n• Auto-Pilot ចងចាំ Setting & Folder Path ភ្លាមៗ\n• បន្ថែម run_id guard ការពារ stale-worker ក្នុង Batch Translate\n\n[ការជួសជុល]\n• ជួសជុល RTX 3050 / FunASR ពេញលេញ (funasr_tables_fix, ctranslate2/transformers, Paraformer save/load, sticky global _GPU_FAILED, FP32 low-VRAM safeguards)"
+  "update_sha256": "6334c2700bc80c9384ad87ba4522db63c691ec36b853f3e73270fe88dff2c7a5",
+  "release_notes": "SK Dubber Pro v1.0.8: GPU Turbo/Safe profiles, NVENC p2 & hwaccel decode, title backup & refined hook length, Chrome profile cap & cleanup, selective merge encode, installer autostart fix."
 }
